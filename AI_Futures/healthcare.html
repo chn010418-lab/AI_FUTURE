@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Healthcare Scenario | A Future We Build With AI</title>
+  <meta name="description" content="Explore AI's revolutionary applications in healthcare: early screening prevention, diagnostic assistance, and remote care, making quality healthcare accessible to everyone.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="logo">AI<span>Futures</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="scenarios.html">Explore</a>
+        <a href="lab.html">Interactive Lab</a>
+        <a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero scenario-hero">
+      <div class="hero-inner">
+        <div class="scenario-icon">🩺</div>
+        <h1 class="display">AI Healthcare Scenario</h1>
+        <h2>The Future of Intelligent Healthcare</h2>
+        <p class="scenario-description">Explore how AI makes quality healthcare accessible to everyone through early screening prevention, diagnostic assistance, and remote care, achieving equitable distribution of medical resources.</p>
+      </div>
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="container">
+        <h3>Core Features</h3>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">🔍</div>
+            <h4>Early Screening & Prevention</h4>
+            <p>AI systems analyze medical images, genetic data, and lifestyle factors to identify disease risks early, enabling precise prevention and early intervention.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🤖</div>
+            <h4>Diagnostic Assistance</h4>
+            <p>Intelligent diagnostic systems assist doctors in making more accurate disease diagnoses, reducing misdiagnosis rates and improving treatment outcomes and patient safety.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🏥</div>
+            <h4>Remote Care</h4>
+            <p>AI-driven telemedicine platforms enable patients to receive professional medical services at home, particularly benefiting those in remote areas and with mobility limitations.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">💊</div>
+            <h4>Personalized Treatment</h4>
+            <p>Based on patient genetics, medical history, and lifestyle habits, AI develops personalized treatment plans that improve therapeutic outcomes and reduce side effects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo-section">
+      <div class="container">
+        <h3>Experience AI Healthcare</h3>
+        <div class="demo-card">
+          <h4>Intelligent Health Risk Assessment</h4>
+          <p>Enter your basic information and lifestyle habits, and AI will assess your health risks and provide prevention recommendations.</p>
+          
+          <div class="demo-form">
+            <div class="form-group">
+              <label for="age">Age: <span id="ageValue">35 years</span></label>
+              <input type="range" id="age" class="demo-slider" min="18" max="80" value="35">
+              <div class="slider-labels">
+                <span>18</span>
+                <span>80</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="gender">Gender:</label>
+              <div class="gender-options">
+                <label class="gender-option">
+                  <input type="radio" name="gender" value="male" checked>
+                  <span class="option-icon">👨</span>
+                  <span class="option-text">Male</span>
+                </label>
+                <label class="gender-option">
+                  <input type="radio" name="gender" value="female">
+                  <span class="option-icon">👩</span>
+                  <span class="option-text">Female</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="lifestyle">Lifestyle:</label>
+              <div class="lifestyle-options">
+                <label class="lifestyle-option">
+                  <input type="radio" name="lifestyle" value="sedentary" checked>
+                  <span class="option-icon">🪑</span>
+                  <span class="option-text">Sedentary</span>
+                </label>
+                <label class="lifestyle-option">
+                  <input type="radio" name="lifestyle" value="light">
+                  <span class="option-icon">🚶</span>
+                  <span class="option-text">Light Activity</span>
+                </label>
+                <label class="lifestyle-option">
+                  <input type="radio" name="lifestyle" value="moderate">
+                  <span class="option-icon">🏃</span>
+                  <span class="option-text">Moderate Exercise</span>
+                </label>
+                <label class="lifestyle-option">
+                  <input type="radio" name="lifestyle" value="active">
+                  <span class="option-icon">💪</span>
+                  <span class="option-text">Highly Active</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="stress">Stress Level: <span id="stressValue">5/10</span></label>
+              <input type="range" id="stress" class="demo-slider" min="1" max="10" value="5">
+              <div class="slider-labels">
+                <span>Low (1)</span>
+                <span>High (10)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-result" id="demoResult" style="display: none;">
+            <div class="result-content">
+              <h5>Your Health Risk Assessment</h5>
+              <div class="risk-score">
+                <span class="score-label">Overall Health Score</span>
+                <span class="score-value">78</span>
+                <span class="score-unit">points</span>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Main Risk Factors</span>
+                <span class="strategy-value">Sedentary Lifestyle</span>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Recommended Tests</span>
+                <span class="strategy-value">Blood pressure, blood sugar, cholesterol</span>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Prevention Recommendations</span>
+                <span class="strategy-value">Increase exercise, improve diet</span>
+              </div>
+              <div class="recommendations">
+                <h6>Personalized Health Recommendations:</h6>
+                <ul>
+                  <li>Engage in at least 150 minutes of moderate-intensity exercise weekly</li>
+                  <li>Increase vegetable and fruit intake, reduce processed foods</li>
+                  <li>Maintain regular sleep schedule, ensure adequate rest</li>
+                  <li>Schedule regular health checkups to monitor key indicators</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+      <div class="container">
+        <h3>Benefits of Healthcare Transformation</h3>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-number">90%</div>
+            <div class="benefit-label">Diagnostic Accuracy Improvement</div>
+            <div class="benefit-description">AI-assisted diagnosis significantly improves disease identification accuracy</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">60%</div>
+            <div class="benefit-label">Healthcare Cost Reduction</div>
+            <div class="benefit-description">Preventive medicine and remote services reduce healthcare expenses</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">24/7</div>
+            <div class="benefit-label">24/7 Monitoring</div>
+            <div class="benefit-description">Smart devices continuously monitor patient health conditions</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">∞</div>
+            <div class="benefit-label">Infinite Possibilities</div>
+            <div class="benefit-description">AI enables healthcare innovation to break through traditional limitations</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section class="applications-section">
+      <div class="container">
+        <h3>Application Scenarios</h3>
+        <div class="applications-grid">
+          <div class="application-card">
+            <h4>Intelligent Medical Imaging</h4>
+            <p>AI analyzes X-rays, CT scans, MRI images, and other medical imaging to quickly identify abnormalities and assist doctors in making accurate diagnoses.</p>
+            <ul>
+              <li>Early tumor detection</li>
+              <li>Fracture identification and analysis</li>
+              <li>Cardiovascular disease screening</li>
+              <li>Ophthalmological disease diagnosis</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Drug Development Acceleration</h4>
+            <p>AI accelerates the new drug development process, from molecular design to clinical trials, significantly shortening time to market.</p>
+            <ul>
+              <li>Molecular structure optimization</li>
+              <li>Drug interaction prediction</li>
+              <li>Clinical trial design</li>
+              <li>Side effect risk assessment</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Health Monitoring Devices</h4>
+            <p>Smart wearable devices and home medical equipment monitor health indicators in real-time, promptly detecting abnormalities.</p>
+            <ul>
+              <li>Heart rate and blood pressure monitoring</li>
+              <li>Sleep quality analysis</li>
+              <li>Exercise health guidance</li>
+              <li>Emergency situation alerts</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Medical Robots</h4>
+            <p>Surgical robots and nursing robots assist in medical work, improving surgical precision and care quality.</p>
+            <ul>
+              <li>Minimally invasive surgery assistance</li>
+              <li>Rehabilitation training guidance</li>
+              <li>Medication delivery management</li>
+              <li>Patient care support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="scenario-cta">
+      <div class="container">
+        <h3>Ready to Experience the Future of AI Healthcare?</h3>
+        <p>Join us to explore how AI revolutionarily transforms healthcare, making quality medical services accessible to everyone.</p>
+        <div class="cta-buttons">
+          <a href="lab.html" class="cta primary">Try Interactive Lab</a>
+          <a href="quiz.html" class="cta secondary">Take Knowledge Quiz</a>
+          <a href="scenarios.html" class="cta secondary">Explore Other Scenarios</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    // Intelligent Health Risk Assessment Interaction
+    document.addEventListener('DOMContentLoaded', function() {
+      const ageSlider = document.getElementById('age');
+      const ageValue = document.getElementById('ageValue');
+      const stressSlider = document.getElementById('stress');
+      const stressValue = document.getElementById('stressValue');
+      const demoResult = document.getElementById('demoResult');
+      
+      // Update age display
+      ageSlider.addEventListener('input', function() {
+        ageValue.textContent = this.value + ' years';
+        updateHealthAssessment();
+      });
+      
+      // Update stress display
+      stressSlider.addEventListener('input', function() {
+        stressValue.textContent = this.value + '/10';
+        updateHealthAssessment();
+      });
+      
+      // Listen to all selection changes
+      document.querySelectorAll('.demo-select').forEach(select => {
+        select.addEventListener('change', updateHealthAssessment);
+      });
+      
+      // Listen to radio button changes
+      document.querySelectorAll('input[name="gender"]').forEach(radio => {
+        radio.addEventListener('change', updateHealthAssessment);
+      });
+      
+      document.querySelectorAll('input[name="lifestyle"]').forEach(radio => {
+        radio.addEventListener('change', updateHealthAssessment);
+      });
+      
+      // Initialize with default values
+      updateHealthAssessment();
+      
+      function updateHealthAssessment() {
+        const age = parseInt(ageSlider.value);
+        const gender = document.querySelector('input[name="gender"]:checked').value;
+        const lifestyle = document.querySelector('input[name="lifestyle"]:checked').value;
+        const diet = 'average'; // Default diet since we removed the diet selector
+        const stress = parseInt(stressSlider.value);
+        
+        // Calculate health score
+        const score = calculateHealthScore(age, gender, lifestyle, diet, stress);
+        const riskFactors = getRiskFactors(lifestyle, diet, stress);
+        const recommendations = getRecommendations(lifestyle, diet, stress);
+        
+        document.querySelector('.score-value').textContent = score;
+        document.querySelector('.strategy-value').textContent = riskFactors;
+        
+        // Show results
+        demoResult.style.display = 'block';
+      }
+      
+      function calculateHealthScore(age, gender, lifestyle, diet, stress) {
+        let score = 100;
+        
+        // Age factor
+        if (age > 60) score -= 15;
+        else if (age > 40) score -= 8;
+        
+        // Lifestyle
+        const lifestyleScores = {
+          'sedentary': -20,
+          'light': -10,
+          'moderate': 0,
+          'active': 10
+        };
+        score += lifestyleScores[lifestyle] || 0;
+        
+        // Diet habits
+        const dietScores = {
+          'unhealthy': -15,
+          'average': -5,
+          'healthy': 5,
+          'very-healthy': 10
+        };
+        score += dietScores[diet] || 0;
+        
+        // Stress level
+        score -= (stress - 5) * 2;
+        
+        return Math.max(Math.min(score, 95), 30);
+      }
+      
+      function getRiskFactors(lifestyle, diet, stress) {
+        const risks = [];
+        if (lifestyle === 'sedentary') risks.push('Sedentary Lifestyle');
+        if (diet === 'unhealthy') risks.push('Unhealthy Diet');
+        if (stress > 7) risks.push('High Stress Level');
+        return risks.length > 0 ? risks.join(', ') : 'Low Risk';
+      }
+      
+      function getRecommendations(lifestyle, diet, stress) {
+        const recommendations = [];
+        if (lifestyle === 'sedentary') recommendations.push('Increase Exercise');
+        if (diet === 'unhealthy') recommendations.push('Improve Diet');
+        if (stress > 7) recommendations.push('Stress Management');
+        return recommendations.length > 0 ? recommendations.join(', ') : 'Maintain Current Status';
+      }
+    });
+  </script>
+</body>
+</html>

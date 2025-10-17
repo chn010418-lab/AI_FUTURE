@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Laboratory | A Future We Build With AI</title>
+  <meta name="description" content="Experience AI applications through interactive demonstrations in education, healthcare, and life management.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="lab-page">
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="logo">AI<span>Futures</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="scenarios.html">Explore</a>
+        <a href="lab.html" class="active">Interactive Lab</a>
+        <a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <h1 class="display">Interactive Laboratory</h1>
+        <p class="lead">Hands-on demonstrations of AI in <span class="pill">education</span>, <span class="pill">healthcare</span>, and <span class="pill">life management</span>.</p>
+      </div>
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+      </div>
+    </section>
+
+    <!-- Interaction lab -->
+    <section class="section lab" id="interact" aria-labelledby="labTitle">
+      <div class="container">
+        <h2 id="labTitle">Interactive Laboratory</h2>
+        <div class="labs">
+          <!-- Education micro-sim -->
+          <div class="lab-card">
+            <header>
+              <h3>Adaptive Learning Engine (Education)</h3>
+            </header>
+            <div class="lab-body">
+              <label for="pace">Learning Pace: <span id="paceVal">Medium</span></label>
+              <input id="pace" type="range" min="0" max="100" value="50" />
+              <div class="kpi">
+                <div>
+                  <div class="kpi-label">Comprehension</div>
+                  <div class="bar"><div class="bar-fill" id="kpiComprehension"></div></div>
+                </div>
+                <div>
+                  <div class="kpi-label">Engagement</div>
+                  <div class="bar"><div class="bar-fill" id="kpiEngagement"></div></div>
+                </div>
+                <div>
+                  <div class="kpi-label">Equity Weight</div>
+                  <div class="bar"><div class="bar-fill" id="kpiEquity"></div></div>
+                </div>
+              </div>
+              <p class="hint">Drag the slider to observe how AI dynamically adjusts pace and resource allocation to support different learners.</p>
+            </div>
+          </div>
+
+          <!-- Healthcare micro-sim -->
+          <div class="lab-card">
+            <header>
+              <h3>Diagnostic Assistant Panel (Healthcare)</h3>
+            </header>
+            <div class="lab-body">
+              <fieldset class="symptoms">
+                <legend>Select Symptoms</legend>
+                <label><input type="checkbox" class="sym" value="fever" /> Fever</label>
+                <label><input type="checkbox" class="sym" value="cough" /> Cough</label>
+                <label><input type="checkbox" class="sym" value="fatigue" /> Fatigue</label>
+                <label><input type="checkbox" class="sym" value="headache" /> Headache</label>
+              </fieldset>
+              <div class="triage">
+                <div class="triage-item"><span>Risk Score</span><strong id="riskScore">0</strong></div>
+                <div class="triage-item"><span>Recommendation</span><strong id="recommendation">—</strong></div>
+              </div>
+              <p class="hint">This is an educational example and does not replace professional medical advice.</p>
+            </div>
+          </div>
+
+          <!-- Life management micro-sim -->
+          <div class="lab-card">
+            <header>
+              <h3>Schedule & Energy Optimizer (Life Management)</h3>
+            </header>
+            <div class="lab-body">
+              <label for="priority">Priority (Health vs Work): <span id="priorityVal">50/50</span></label>
+              <input id="priority" type="range" min="0" max="100" value="50" />
+              <div class="compare">
+                <div class="compare-col">
+                  <h4>Suggested Schedule</h4>
+                  <ul id="scheduleList" class="schedule"></ul>
+                </div>
+                <div class="compare-col">
+                  <h4>Estimated Energy</h4>
+                  <div class="energy">
+                    <div>Home Energy Index <strong id="homeEnergy">—</strong></div>
+                    <div>Travel Carbon Footprint <strong id="travelCO2">—</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

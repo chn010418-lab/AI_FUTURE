@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Education Scenario | A Future We Build With AI</title>
+  <meta name="description" content="Explore AI's revolutionary applications in education: adaptive learning, personalized tutoring, and equity support, ensuring every student gets the best educational experience.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="logo">AI<span>Futures</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="scenarios.html">Explore</a>
+        <a href="lab.html">Interactive Lab</a>
+        <a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero scenario-hero">
+      <div class="hero-inner">
+        <div class="scenario-icon">🎓</div>
+        <h1 class="display">AI Education Scenario</h1>
+        <h2>Revolutionary Educational Transformation</h2>
+        <p class="scenario-description">Explore how AI creates the most suitable learning experience for every student through adaptive learning systems, personalized tutoring, and equity support, ensuring no one is left behind.</p>
+      </div>
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="container">
+        <h3>Core Features</h3>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">🧠</div>
+            <h4>Adaptive Learning</h4>
+            <p>AI systems analyze students' learning patterns, strengths, and weaknesses in real-time, automatically adjusting teaching content and pace to ensure every student learns in their optimal way.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">👨‍🏫</div>
+            <h4>Personalized Tutoring</h4>
+            <p>24/7 intelligent tutors provide instant help, offering customized explanations and practice suggestions based on students' question types and learning styles.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">⚖️</div>
+            <h4>Equity Support</h4>
+            <p>AI identifies and eliminates educational inequalities, providing equal learning opportunities and resource support for students from different backgrounds.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📊</div>
+            <h4>Real-time Feedback</h4>
+            <p>Instant assessment of learning progress with detailed analysis reports, helping students and teachers understand learning effectiveness and adjust strategies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo-section">
+      <div class="container">
+        <h3>Experience AI Education</h3>
+        <div class="demo-card">
+          <h4>Personalized Learning Plan Generator</h4>
+          <p>Enter your learning goals and current level, and AI will generate the most suitable learning plan for you.</p>
+          
+          <div class="demo-form">
+            <div class="form-group">
+              <label for="studentAge">Student Age:</label>
+              <select id="studentAge" class="demo-select">
+                <option value="6-12">6-12 years (Elementary)</option>
+                <option value="13-15">13-15 years (Middle School)</option>
+                <option value="16-18">16-18 years (High School)</option>
+                <option value="18+">18+ years (Adult)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject:</label>
+              <select id="subject" class="demo-select">
+                <option value="math">Mathematics</option>
+                <option value="science">Science</option>
+                <option value="language">Language</option>
+                <option value="history">History</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="learningStyle">Learning Style:</label>
+              <div class="style-options">
+                <label class="style-option">
+                  <input type="radio" name="learningStyle" value="visual" checked>
+                  <span class="option-icon">👁️</span>
+                  <span class="option-text">Visual</span>
+                </label>
+                <label class="style-option">
+                  <input type="radio" name="learningStyle" value="auditory">
+                  <span class="option-icon">👂</span>
+                  <span class="option-text">Auditory</span>
+                </label>
+                <label class="style-option">
+                  <input type="radio" name="learningStyle" value="kinesthetic">
+                  <span class="option-icon">✋</span>
+                  <span class="option-text">Kinesthetic</span>
+                </label>
+                <label class="style-option">
+                  <input type="radio" name="learningStyle" value="mixed">
+                  <span class="option-icon">🔄</span>
+                  <span class="option-text">Mixed</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="timeAvailable">Daily Study Time: <span id="timeValue">60 minutes</span></label>
+              <input type="range" id="timeAvailable" class="demo-slider" min="30" max="180" value="60">
+              <div class="slider-labels">
+                <span>30min</span>
+                <span>180min</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-result" id="demoResult" style="display: none;">
+            <div class="result-content">
+              <h5>Your Personalized Learning Plan</h5>
+              <div class="learning-score">
+                <span class="score-label">Learning Efficiency Score</span>
+                <span class="score-value">85</span>
+                <span class="score-unit">points</span>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Recommended Learning Method</span>
+                <span class="strategy-value">Interactive Learning</span>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Daily Study Schedule</span>
+                <span class="strategy-value">45 minutes theory + 15 minutes practice</span>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Learning Progress Assessment</span>
+                <span class="strategy-value">Weekly comprehensive tests</span>
+              </div>
+              <div class="recommendations">
+                <h6>Personalized Recommendations:</h6>
+                <ul>
+                  <li>Combine visual charts and real cases to understand abstract concepts</li>
+                  <li>Take a break every 20 minutes to maintain learning efficiency</li>
+                  <li>Use mind maps to organize knowledge points</li>
+                  <li>Regularly discuss with study partners to deepen understanding</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+      <div class="container">
+        <h3>Benefits of Educational Transformation</h3>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-number">95%</div>
+            <div class="benefit-label">Learning Efficiency Improvement</div>
+            <div class="benefit-description">Personalized learning paths significantly improve learning efficiency</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">80%</div>
+            <div class="benefit-label">Educational Gap Reduction</div>
+            <div class="benefit-description">AI helps narrow educational resource gaps between different regions</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">24/7</div>
+            <div class="benefit-label">24/7 Support</div>
+            <div class="benefit-description">Intelligent tutors provide learning assistance anytime for students</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">∞</div>
+            <div class="benefit-label">Infinite Possibilities</div>
+            <div class="benefit-description">Every student can discover their learning potential</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section class="applications-section">
+      <div class="container">
+        <h3>Application Scenarios</h3>
+        <div class="applications-grid">
+          <div class="application-card">
+            <h4>Intelligent Course Design</h4>
+            <p>AI automatically generates the most suitable course content and teaching plans based on student group characteristics and learning objectives.</p>
+            <ul>
+              <li>Dynamic course difficulty adjustment</li>
+              <li>Personalized learning paths</li>
+              <li>Multimedia content integration</li>
+              <li>Real-time learning effectiveness assessment</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Intelligent Assignment Grading</h4>
+            <p>AI automatically grades assignments, providing detailed error analysis and improvement suggestions, reducing teachers' workload.</p>
+            <ul>
+              <li>Instant feedback mechanism</li>
+              <li>Error pattern recognition</li>
+              <li>Personalized improvement suggestions</li>
+              <li>Learning progress tracking</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Virtual Learning Companion</h4>
+            <p>AI learning companions accompany students' growth, providing emotional support and learning motivation, making learning more engaging.</p>
+            <ul>
+              <li>Emotional intelligence support</li>
+              <li>Learning motivation stimulation</li>
+              <li>Social skills development</li>
+              <li>Growth record tracking</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Teacher AI Assistant</h4>
+            <p>Provides intelligent teaching support for teachers, including student analysis, teaching suggestions, and classroom management optimization.</p>
+            <ul>
+              <li>Student behavior analysis</li>
+              <li>Teaching strategy recommendations</li>
+              <li>Classroom interaction optimization</li>
+              <li>Parent communication assistance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="scenario-cta">
+      <div class="container">
+        <h3>Ready to Experience the Future of AI Education?</h3>
+        <p>Join us to explore how AI revolutionarily transforms education, creating infinite possibilities for every learner.</p>
+        <div class="cta-buttons">
+          <a href="lab.html" class="cta primary">Try Interactive Lab</a>
+          <a href="quiz.html" class="cta secondary">Take Knowledge Quiz</a>
+          <a href="scenarios.html" class="cta secondary">Explore Other Scenarios</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    // Personalized Learning Plan Generator Interaction
+    document.addEventListener('DOMContentLoaded', function() {
+      const timeSlider = document.getElementById('timeAvailable');
+      const timeValue = document.getElementById('timeValue');
+      const demoResult = document.getElementById('demoResult');
+      
+      // Update time display
+      timeSlider.addEventListener('input', function() {
+        timeValue.textContent = this.value + ' minutes';
+        updateLearningPlan();
+      });
+      
+      // Listen to all selection changes
+      document.querySelectorAll('.demo-select').forEach(select => {
+        select.addEventListener('change', updateLearningPlan);
+      });
+      
+      // Listen to radio button changes
+      document.querySelectorAll('input[name="learningStyle"]').forEach(radio => {
+        radio.addEventListener('change', updateLearningPlan);
+      });
+      
+      // Initialize with default values
+      updateLearningPlan();
+      
+      function updateLearningPlan() {
+        const age = document.getElementById('studentAge').value;
+        const subject = document.getElementById('subject').value;
+        const style = document.querySelector('input[name="learningStyle"]:checked').value;
+        const time = parseInt(timeSlider.value);
+        
+        // Update learning plan based on selections
+        const score = calculateLearningScore(age, subject, style, time);
+        const strategy = getLearningStrategy(style, time);
+        
+        document.querySelector('.score-value').textContent = score;
+        document.querySelector('.strategy-value').textContent = strategy;
+        
+        // Show results
+        demoResult.style.display = 'block';
+      }
+      
+      function calculateLearningScore(age, subject, style, time) {
+        let score = 70;
+        if (time >= 90) score += 15;
+        if (style === 'mixed') score += 10;
+        if (age === '16-18') score += 5;
+        return Math.min(score, 95);
+      }
+      
+      function getLearningStrategy(style, time) {
+        const strategies = {
+          'visual': 'Chart Learning + Visual Memory Techniques',
+          'auditory': 'Audio Learning + Discussion Exchange',
+          'kinesthetic': 'Hands-on Practice + Experimental Learning',
+          'mixed': 'Multimedia Learning + Diverse Practice'
+        };
+        return strategies[style] || 'Comprehensive Learning Method';
+      }
+    });
+  </script>
+</body>
+</html>

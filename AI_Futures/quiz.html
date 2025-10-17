@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz | A Future We Build With AI</title>
+  <meta name="description" content="Test your knowledge about AI's impact on education, healthcare, and life management.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="logo">AI<span>Futures</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="scenarios.html">Explore</a>
+        <a href="lab.html">Interactive Lab</a>
+        <a href="quiz.html" class="active">Quiz</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <h1 class="display">AI Knowledge Quiz</h1>
+        <p class="lead">Test your understanding of how AI creates a <span class="pill">better future</span> for everyone.</p>
+      </div>
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+      </div>
+    </section>
+
+    <!-- Quiz -->
+    <section class="section quiz" id="quiz" aria-labelledby="quizTitle">
+      <div class="container">
+        <h2 id="quizTitle">Quiz: How Does AI Create a Better Future?</h2>
+        <form class="quiz-form" id="quizForm">
+          <div class="q">
+            <p>1） In education, which approach best promotes equity?</p>
+            <label><input type="radio" name="q1" value="a"> Provide identical materials to all students</label>
+            <label><input type="radio" name="q1" value="b"> Offer personalized support based on learning differences</label>
+            <label><input type="radio" name="q1" value="c"> Give more resources only to high-performing students</label>
+          </div>
+          <div class="q">
+            <p>2) The correct role of diagnostic assistance systems is:</p>
+            <label><input type="radio" name="q2" value="a"> Replace doctors and make independent diagnoses</label>
+            <label><input type="radio" name="q2" value="b"> Provide reference opinions to assist clinical decisions</label>
+            <label><input type="radio" name="q2" value="c"> Only use when devices are offline</label>
+          </div>
+          <div class="q">
+            <p>3) In life management, AI optimization recommendations should prioritize:</p>
+            <label><input type="radio" name="q3" value="a"> User goals, health, and sustainability</label>
+            <label><input type="radio" name="q3" value="b"> Arbitrarily reducing sleep time</label>
+            <label><input type="radio" name="q3" value="c"> Ignoring user preferences</label>
+          </div>
+          <button type="submit" class="cta small">Submit</button>
+          <div id="quizResult" class="quiz-result" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

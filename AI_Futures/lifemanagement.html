@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Life Management Scenario | A Future We Build With AI</title>
+  <meta name="description" content="Explore AI's revolutionary applications in life management: smart scheduling, energy optimization, and sustainable living, making AI your life assistant.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="logo">AI<span>Futures</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="scenarios.html">Explore</a>
+        <a href="lab.html">Interactive Lab</a>
+        <a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero scenario-hero">
+      <div class="hero-inner">
+        <div class="scenario-icon">🏡</div>
+        <h1 class="display">AI Life Management Scenario</h1>
+        <h2>Intelligent Life Assistant</h2>
+        <p class="scenario-description">Explore how AI helps you find the perfect balance between work, health, and environmental protection through smart scheduling, energy optimization, and sustainable living management.</p>
+      </div>
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="container">
+        <h3>Core Features</h3>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">📅</div>
+            <h4>Smart Scheduling</h4>
+            <p>AI analyzes your work patterns, lifestyle habits, and preferences to automatically optimize your schedule, ensuring perfect work-life balance.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <h4>Energy Optimization</h4>
+            <p>Intelligent energy management systems monitor home electricity usage, automatically adjusting device usage to maximize energy efficiency and reduce carbon emissions.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🌱</div>
+            <h4>Sustainable Living</h4>
+            <p>AI tracks your carbon footprint, provides environmental recommendations, and helps you build a more sustainable lifestyle.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">💡</div>
+            <h4>Smart Decision Making</h4>
+            <p>Based on data analysis and personal preferences, AI provides optimal life decision recommendations, from shopping to investments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo-section">
+      <div class="container">
+        <h3>Experience AI Life Management</h3>
+        <div class="demo-card">
+          <h4>Smart Schedule Optimizer</h4>
+          <p>Enter your daily schedule and preferences, and AI will generate the optimal life management solution for you.</p>
+          
+          <div class="demo-form">
+            <div class="form-group">
+              <label for="workHours">Daily Work Hours: <span id="workHoursValue">8 hours</span></label>
+              <input type="range" id="workHours" class="demo-slider" min="4" max="12" value="8">
+              <div class="slider-labels">
+                <span>4h</span>
+                <span>12h</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sleepTime">Sleep Time: <span id="sleepTimeValue">8 hours</span></label>
+              <input type="range" id="sleepTime" class="demo-slider" min="6" max="10" value="8">
+              <div class="slider-labels">
+                <span>6h</span>
+                <span>10h</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="exercise">Exercise Preference:</label>
+              <div class="exercise-options">
+                <label class="exercise-option">
+                  <input type="radio" name="exercise" value="none" checked>
+                  <span class="option-icon">😴</span>
+                  <span class="option-text">No Exercise</span>
+                </label>
+                <label class="exercise-option">
+                  <input type="radio" name="exercise" value="light">
+                  <span class="option-icon">🚶</span>
+                  <span class="option-text">Light Exercise</span>
+                </label>
+                <label class="exercise-option">
+                  <input type="radio" name="exercise" value="moderate">
+                  <span class="option-icon">🏃</span>
+                  <span class="option-text">Moderate Exercise</span>
+                </label>
+                <label class="exercise-option">
+                  <input type="radio" name="exercise" value="intense">
+                  <span class="option-icon">💪</span>
+                  <span class="option-text">Intense Exercise</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="energyLevel">Current Energy Level: <span id="energyLevelValue">7/10</span></label>
+              <input type="range" id="energyLevel" class="demo-slider" min="1" max="10" value="7">
+              <div class="slider-labels">
+                <span>Low (1)</span>
+                <span>High (10)</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="goals">Life Goals:</label>
+              <div class="goals-options">
+                <label class="goals-option">
+                  <input type="radio" name="goals" value="work" checked>
+                  <span class="option-icon">💼</span>
+                  <span class="option-text">Focus on Work</span>
+                </label>
+                <label class="goals-option">
+                  <input type="radio" name="goals" value="health">
+                  <span class="option-icon">🏥</span>
+                  <span class="option-text">Healthy Living</span>
+                </label>
+                <label class="goals-option">
+                  <input type="radio" name="goals" value="balance">
+                  <span class="option-icon">⚖️</span>
+                  <span class="option-text">Work-Life Balance</span>
+                </label>
+                <label class="goals-option">
+                  <input type="radio" name="goals" value="sustainability">
+                  <span class="option-icon">🌱</span>
+                  <span class="option-text">Sustainable Living</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-result" id="demoResult" style="display: none;">
+            <div class="result-content">
+              <h5>Your Smart Life Management Solution</h5>
+              <div class="optimization-metrics">
+                <div class="metric">
+                  <span class="metric-label">Life Efficiency Score</span>
+                  <span class="metric-value">82 points</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-label">Work-Life Balance</span>
+                  <span class="metric-value">Good</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-label">Health Index</span>
+                  <span class="metric-value">85 points</span>
+                </div>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Recommended Schedule</span>
+                <span class="strategy-value">Wake up at 7 AM, sleep at 11 PM</span>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Best Exercise Time</span>
+                <span class="strategy-value">7:30-8:00 AM</span>
+              </div>
+              <div class="strategy-item">
+                <span class="strategy-label">Peak Work Hours</span>
+                <span class="strategy-value">9:00-11:00 AM, 2:00-4:00 PM</span>
+              </div>
+              <div class="recommendations">
+                <h6>Personalized Life Recommendations:</h6>
+                <ul>
+                  <li>Maintain regular schedule and ensure adequate sleep</li>
+                  <li>Take 5-10 minute stretching breaks during work</li>
+                  <li>Schedule rest time appropriately to avoid overwork</li>
+                  <li>Regularly evaluate and adjust your life plan</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+      <div class="container">
+        <h3>Benefits of Life Management</h3>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-number">40%</div>
+            <div class="benefit-label">Efficiency Improvement</div>
+            <div class="benefit-description">Smart scheduling makes life more efficient and organized</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">30%</div>
+            <div class="benefit-label">Energy Savings</div>
+            <div class="benefit-description">Smart energy management significantly reduces energy consumption</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">50%</div>
+            <div class="benefit-label">Carbon Footprint Reduction</div>
+            <div class="benefit-description">Sustainable lifestyle protects the environment</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">∞</div>
+            <div class="benefit-label">Infinite Possibilities</div>
+            <div class="benefit-description">AI makes life management more intelligent</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section class="applications-section">
+      <div class="container">
+        <h3>Application Scenarios</h3>
+        <div class="applications-grid">
+          <div class="application-card">
+            <h4>Smart Home Control</h4>
+            <p>AI controls home devices, automatically adjusting temperature, lighting, and security systems based on your daily routines.</p>
+            <ul>
+              <li>Automatic temperature regulation</li>
+              <li>Smart lighting control</li>
+              <li>Security monitoring system</li>
+              <li>Device maintenance reminders</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Personal Financial Management</h4>
+            <p>AI analyzes your income and expenses, provides financial advice, and helps you achieve your financial goals.</p>
+            <ul>
+              <li>Income and expense analysis reports</li>
+              <li>Investment recommendations</li>
+              <li>Budget planning</li>
+              <li>Risk alerts</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Healthy Living Guidance</h4>
+            <p>AI monitors your health data and provides personalized exercise and dietary recommendations.</p>
+            <ul>
+              <li>Exercise plan development</li>
+              <li>Nutritional pairing suggestions</li>
+              <li>Sleep quality optimization</li>
+              <li>Health goal tracking</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Eco-Friendly Life Assistant</h4>
+            <p>AI tracks your environmental behaviors and provides specific recommendations for reducing your carbon footprint.</p>
+            <ul>
+              <li>Carbon footprint calculation</li>
+              <li>Environmental behavior suggestions</li>
+              <li>Green travel planning</li>
+              <li>Sustainable shopping guidance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="scenario-cta">
+      <div class="container">
+        <h3>Ready to Experience the Future of AI Life Management?</h3>
+        <p>Join us to explore how AI makes life smarter, more efficient, and more sustainable.</p>
+        <div class="cta-buttons">
+          <a href="lab.html" class="cta primary">Try Interactive Lab</a>
+          <a href="quiz.html" class="cta secondary">Take Knowledge Quiz</a>
+          <a href="scenarios.html" class="cta secondary">Explore Other Scenarios</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    // Smart Schedule Optimizer Interaction
+    document.addEventListener('DOMContentLoaded', function() {
+      const workHoursSlider = document.getElementById('workHours');
+      const workHoursValue = document.getElementById('workHoursValue');
+      const sleepTimeSlider = document.getElementById('sleepTime');
+      const sleepTimeValue = document.getElementById('sleepTimeValue');
+      const energyLevelSlider = document.getElementById('energyLevel');
+      const energyLevelValue = document.getElementById('energyLevelValue');
+      const demoResult = document.getElementById('demoResult');
+      
+      // Update work hours display
+      workHoursSlider.addEventListener('input', function() {
+        workHoursValue.textContent = this.value + ' hours';
+        updateLifeManagement();
+      });
+      
+      // Update sleep time display
+      sleepTimeSlider.addEventListener('input', function() {
+        sleepTimeValue.textContent = this.value + ' hours';
+        updateLifeManagement();
+      });
+      
+      // Update energy level display
+      energyLevelSlider.addEventListener('input', function() {
+        energyLevelValue.textContent = this.value + '/10';
+        updateLifeManagement();
+      });
+      
+      // Listen to all selection changes
+      document.querySelectorAll('.demo-select').forEach(select => {
+        select.addEventListener('change', updateLifeManagement);
+      });
+      
+      // Listen to radio button changes
+      document.querySelectorAll('input[name="exercise"]').forEach(radio => {
+        radio.addEventListener('change', updateLifeManagement);
+      });
+      
+      document.querySelectorAll('input[name="goals"]').forEach(radio => {
+        radio.addEventListener('change', updateLifeManagement);
+      });
+      
+      // Initialize with default values
+      updateLifeManagement();
+      
+      function updateLifeManagement() {
+        const workHours = parseInt(workHoursSlider.value);
+        const sleepTime = parseInt(sleepTimeSlider.value);
+        const exercise = document.querySelector('input[name="exercise"]:checked').value;
+        const energyLevel = parseInt(energyLevelSlider.value);
+        const goals = document.querySelector('input[name="goals"]:checked').value;
+        
+        // Calculate life management solution
+        const efficiency = calculateEfficiency(workHours, sleepTime, exercise, energyLevel);
+        const schedule = generateSchedule(workHours, sleepTime, exercise, goals);
+        
+        document.querySelector('.metric-value').textContent = efficiency + ' points';
+        document.querySelector('.strategy-value').textContent = schedule;
+        
+        // Show results
+        demoResult.style.display = 'block';
+      }
+      
+      function calculateEfficiency(workHours, sleepTime, exercise, energyLevel) {
+        let score = 70;
+        
+        // Work hours impact
+        if (workHours >= 8 && workHours <= 10) score += 10;
+        else if (workHours > 10) score -= 5;
+        
+        // Sleep time impact
+        if (sleepTime >= 7 && sleepTime <= 9) score += 15;
+        else if (sleepTime < 6) score -= 10;
+        
+        // Exercise impact
+        const exerciseScores = {
+          'none': -5,
+          'light': 5,
+          'moderate': 10,
+          'intense': 15
+        };
+        score += exerciseScores[exercise] || 0;
+        
+        // Energy level impact
+        score += (energyLevel - 5) * 2;
+        
+        return Math.max(Math.min(score, 95), 40);
+      }
+      
+      function generateSchedule(workHours, sleepTime, exercise, goals) {
+        const wakeTime = 7;
+        const sleepTime_hour = 23 - sleepTime;
+        
+        let schedule = `Wake up at ${wakeTime} AM, sleep at ${sleepTime_hour} PM`;
+        
+        if (exercise !== 'none') {
+          if (exercise === 'light' || exercise === 'moderate') {
+            schedule += `, recommended exercise at ${wakeTime + 0.5} AM`;
+          } else {
+            schedule += `, recommended exercise at ${wakeTime} AM or ${sleepTime_hour - 1} PM`;
+          }
+        }
+        
+        return schedule;
+      }
+    });
+  </script>
+</body>
+</html>

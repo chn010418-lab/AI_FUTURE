@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Creativity Scenario | A Future We Build With AI</title>
+  <meta name="description" content="Explore AI's revolutionary applications in creativity: human-AI collaboration, rapid prototyping, and accessible creation, amplifying artistic potential for everyone.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="logo">AI<span>Futures</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="scenarios.html">Explore</a>
+        <a href="lab.html">Interactive Lab</a>
+        <a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero scenario-hero">
+      <div class="hero-inner">
+        <div class="scenario-icon">✨</div>
+        <h1 class="display">AI Creativity Scenario</h1>
+        <h2>Human-AI Creative Partnership</h2>
+        <p class="scenario-description">Explore how AI amplifies artistic potential through human-AI collaboration, rapid prototyping, and accessible creation, making creativity available to everyone.</p>
+      </div>
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="container">
+        <h3>Core Features</h3>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">🤝</div>
+            <h4>Human-AI Collaboration</h4>
+            <p>AI becomes your creative partner, understanding your artistic vision and providing intelligent suggestions to enhance your creative process.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <h4>Rapid Prototyping</h4>
+            <p>Transform ideas into reality at lightning speed with AI-powered tools that accelerate the creative development process.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🎨</div>
+            <h4>Accessible Creation</h4>
+            <p>Break down barriers to creativity with AI tools that make professional-level artistic creation accessible to everyone.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">💡</div>
+            <h4>Inspiration Generation</h4>
+            <p>AI analyzes trends, styles, and patterns to provide endless inspiration and creative direction for your projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo-section">
+      <div class="container">
+        <h3>Experience AI Creativity</h3>
+        <div class="demo-card">
+          <h4>Creative Idea Generator</h4>
+          <p>Input your creative preferences and goals, and AI will generate personalized creative ideas and inspiration.</p>
+          
+          <div class="demo-form">
+            <div class="form-group">
+              <label for="creativeField">Creative Field:</label>
+              <div class="field-options">
+                <label class="field-option">
+                  <input type="radio" name="creativeField" value="visual" checked>
+                  <span class="option-icon">🎨</span>
+                  <span class="option-text">Visual Arts</span>
+                </label>
+                <label class="field-option">
+                  <input type="radio" name="creativeField" value="music">
+                  <span class="option-icon">🎵</span>
+                  <span class="option-text">Music</span>
+                </label>
+                <label class="field-option">
+                  <input type="radio" name="creativeField" value="writing">
+                  <span class="option-icon">✍️</span>
+                  <span class="option-text">Writing</span>
+                </label>
+                <label class="field-option">
+                  <input type="radio" name="creativeField" value="design">
+                  <span class="option-icon">🎯</span>
+                  <span class="option-text">Design</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="skillLevel">Skill Level:</label>
+              <div class="skill-options">
+                <label class="skill-option">
+                  <input type="radio" name="skillLevel" value="beginner" checked>
+                  <span class="option-icon">🌱</span>
+                  <span class="option-text">Beginner</span>
+                </label>
+                <label class="skill-option">
+                  <input type="radio" name="skillLevel" value="intermediate">
+                  <span class="option-icon">🌿</span>
+                  <span class="option-text">Intermediate</span>
+                </label>
+                <label class="skill-option">
+                  <input type="radio" name="skillLevel" value="advanced">
+                  <span class="option-icon">🌳</span>
+                  <span class="option-text">Advanced</span>
+                </label>
+                <label class="skill-option">
+                  <input type="radio" name="skillLevel" value="professional">
+                  <span class="option-icon">🏆</span>
+                  <span class="option-text">Professional</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="timeAvailable">Available Time: <span id="timeValue">60 minutes</span></label>
+              <input type="range" id="timeAvailable" class="demo-slider" min="15" max="240" value="60">
+              <div class="slider-labels">
+                <span>15min</span>
+                <span>240min</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inspiration">Inspiration Source:</label>
+              <div class="inspiration-options">
+                <label class="inspiration-option">
+                  <input type="radio" name="inspiration" value="nature" checked>
+                  <span class="option-icon">🌿</span>
+                  <span class="option-text">Nature</span>
+                </label>
+                <label class="inspiration-option">
+                  <input type="radio" name="inspiration" value="technology">
+                  <span class="option-icon">💻</span>
+                  <span class="option-text">Technology</span>
+                </label>
+                <label class="inspiration-option">
+                  <input type="radio" name="inspiration" value="culture">
+                  <span class="option-icon">🏛️</span>
+                  <span class="option-text">Culture</span>
+                </label>
+                <label class="inspiration-option">
+                  <input type="radio" name="inspiration" value="emotions">
+                  <span class="option-icon">❤️</span>
+                  <span class="option-text">Emotions</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-result" id="demoResult" style="display: none;">
+            <div class="result-content">
+              <h5>Your Creative Ideas</h5>
+              <div class="creative-ideas">
+                <div class="idea-item">
+                  <h6>Project Concept</h6>
+                  <p>Create an interactive digital art installation that responds to environmental sounds and user movement.</p>
+                  <div class="medium-suggestion">Medium: Digital projection, motion sensors, audio processing</div>
+                </div>
+                <div class="idea-item">
+                  <h6>Inspiration Direction</h6>
+                  <p>Explore the intersection of organic forms and geometric patterns found in natural growth structures.</p>
+                  <div class="medium-suggestion">Technique: Generative algorithms, parametric design</div>
+                </div>
+                <div class="idea-item">
+                  <h6>Collaboration Opportunity</h6>
+                  <p>Partner with local musicians to create a multimedia performance combining live music with AI-generated visuals.</p>
+                  <div class="medium-suggestion">Platform: Live performance, real-time rendering</div>
+                </div>
+              </div>
+              <div class="recommendations">
+                <h6>Creative Development Tips:</h6>
+                <ul>
+                  <li>Start with quick sketches to explore multiple concepts</li>
+                  <li>Use AI tools for rapid iteration and experimentation</li>
+                  <li>Collaborate with other creatives for fresh perspectives</li>
+                  <li>Document your creative process for future reference</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+      <div class="container">
+        <h3>Benefits of Creative Transformation</h3>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-number">10x</div>
+            <div class="benefit-label">Creative Speed</div>
+            <div class="benefit-description">AI accelerates creative workflows dramatically</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">∞</div>
+            <div class="benefit-label">Unlimited Ideas</div>
+            <div class="benefit-description">AI generates endless creative possibilities</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">100%</div>
+            <div class="benefit-label">Accessible</div>
+            <div class="benefit-description">Professional tools available to everyone</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-number">∞</div>
+            <div class="benefit-label">Infinite Potential</div>
+            <div class="benefit-description">AI unlocks unlimited creative potential</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section class="applications-section">
+      <div class="container">
+        <h3>Application Scenarios</h3>
+        <div class="applications-grid">
+          <div class="application-card">
+            <h4>AI Art Generation</h4>
+            <p>Create stunning visual art with AI assistance, from concept sketches to finished masterpieces.</p>
+            <ul>
+              <li>Style transfer and adaptation</li>
+              <li>Color palette optimization</li>
+              <li>Composition enhancement</li>
+              <li>Texture and detail refinement</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Music Composition</h4>
+            <p>AI collaborates in music creation, from melody generation to full orchestral arrangements.</p>
+            <ul>
+              <li>Melody and harmony generation</li>
+              <li>Instrument arrangement</li>
+              <li>Genre style adaptation</li>
+              <li>Audio mixing and mastering</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Content Creation</h4>
+            <p>AI assists in writing, video production, and multimedia content creation across all platforms.</p>
+            <ul>
+              <li>Script and story development</li>
+              <li>Video editing and effects</li>
+              <li>Social media content</li>
+              <li>Marketing materials</li>
+            </ul>
+          </div>
+          <div class="application-card">
+            <h4>Design Innovation</h4>
+            <p>AI-powered design tools revolutionize product design, architecture, and user experience.</p>
+            <ul>
+              <li>3D modeling and rendering</li>
+              <li>User interface design</li>
+              <li>Architectural visualization</li>
+              <li>Fashion and textile design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="scenario-cta">
+      <div class="container">
+        <h3>Ready to Experience the Future of AI Creativity?</h3>
+        <p>Join us to explore how AI revolutionarily transforms creative expression, making artistic creation accessible to everyone.</p>
+        <div class="cta-buttons">
+          <a href="lab.html" class="cta primary">Try Interactive Lab</a>
+          <a href="quiz.html" class="cta secondary">Take Knowledge Quiz</a>
+          <a href="scenarios.html" class="cta secondary">Explore Other Scenarios</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    // Creative Idea Generator Interaction
+    document.addEventListener('DOMContentLoaded', function() {
+      const timeSlider = document.getElementById('timeAvailable');
+      const timeValue = document.getElementById('timeValue');
+      const demoResult = document.getElementById('demoResult');
+      
+      // Update time display
+      timeSlider.addEventListener('input', function() {
+        timeValue.textContent = this.value + ' minutes';
+        updateCreativeIdeas();
+      });
+      
+      // Listen to all selection changes
+      document.querySelectorAll('.demo-select').forEach(select => {
+        select.addEventListener('change', updateCreativeIdeas);
+      });
+      
+      // Listen to radio button changes
+      document.querySelectorAll('input[name="creativeField"]').forEach(radio => {
+        radio.addEventListener('change', updateCreativeIdeas);
+      });
+      
+      document.querySelectorAll('input[name="skillLevel"]').forEach(radio => {
+        radio.addEventListener('change', updateCreativeIdeas);
+      });
+      
+      document.querySelectorAll('input[name="inspiration"]').forEach(radio => {
+        radio.addEventListener('change', updateCreativeIdeas);
+      });
+      
+      // Initialize with default values
+      updateCreativeIdeas();
+      
+      function updateCreativeIdeas() {
+        const field = document.querySelector('input[name="creativeField"]:checked').value;
+        const skill = document.querySelector('input[name="skillLevel"]:checked').value;
+        const time = parseInt(timeSlider.value);
+        const inspiration = document.querySelector('input[name="inspiration"]:checked').value;
+        const style = 'modern'; // Default style since we removed the style selector
+        
+        // Generate creative ideas based on inputs
+        const ideas = generateCreativeIdeas(field, skill, time, inspiration, style);
+        updateIdeaDisplay(ideas);
+        
+        // Show results
+        demoResult.style.display = 'block';
+      }
+      
+      function generateCreativeIdeas(field, skill, time, inspiration, style) {
+        const ideas = {
+          visual: {
+            concept: "Create an interactive digital art installation that responds to environmental sounds and user movement.",
+            inspiration: "Explore the intersection of organic forms and geometric patterns found in natural growth structures.",
+            collaboration: "Partner with local musicians to create a multimedia performance combining live music with AI-generated visuals."
+          },
+          music: {
+            concept: "Compose a generative music piece that evolves based on real-time data from urban environments.",
+            inspiration: "Blend traditional instruments with AI-generated electronic soundscapes.",
+            collaboration: "Create a collaborative album where human musicians and AI systems co-compose each track."
+          },
+          writing: {
+            concept: "Write an interactive story where readers' choices influence AI-generated narrative branches.",
+            inspiration: "Explore themes of human-AI relationships through speculative fiction.",
+            collaboration: "Develop a collaborative writing project with AI as a co-author."
+          },
+          design: {
+            concept: "Design a sustainable product using AI-optimized materials and manufacturing processes.",
+            inspiration: "Create user interfaces that adapt to individual user behavior patterns.",
+            collaboration: "Develop a design system that combines human creativity with AI efficiency."
+          }
+        };
+        
+        return ideas[field] || ideas.visual;
+      }
+      
+      function updateIdeaDisplay(ideas) {
+        const conceptElement = document.querySelector('.idea-item:nth-child(1) p');
+        const inspirationElement = document.querySelector('.idea-item:nth-child(2) p');
+        const collaborationElement = document.querySelector('.idea-item:nth-child(3) p');
+        
+        if (conceptElement) conceptElement.textContent = ideas.concept;
+        if (inspirationElement) inspirationElement.textContent = ideas.inspiration;
+        if (collaborationElement) collaborationElement.textContent = ideas.collaboration;
+      }
+    });
+  </script>
+</body>
+</html>

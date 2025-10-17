@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A Future We Build With AI | Interactive AI Scenarios</title>
+  <meta name="description" content="An interactive website showcasing AI's future applications in education, healthcare, life management, and creativity, demonstrating how it enhances quality of life, promotes social equity, and inspires innovation.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="logo">AI<span>Futures</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="scenarios.html">Explore</a>
+        <a href="lab.html">Interactive Lab</a>
+        <a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <h1 class="display">A Future We Build With AI</h1>
+        <p class="lead">An immersive interactive journey to experience how AI <span class="pill">enhances quality of life</span>, <span class="pill">promotes social equity</span>, and <span class="pill">inspires creativity</span>.</p>
+        <a href="scenarios.html" class="cta" id="startExploring" aria-describedby="startHint">Start Exploring</a>
+        <p id="startHint" class="visually-hidden">Click to go to the scenarios exploration page</p>
+      </div>
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+      </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-icon">🎓</div>
+            <div class="stat-number">4</div>
+            <div class="stat-label">AI Scenarios</div>
+            <div class="stat-description">Explore how AI transforms education, healthcare, life management, and creativity</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">🔬</div>
+            <div class="stat-number">3</div>
+            <div class="stat-label">Interactive Labs</div>
+            <div class="stat-description">Hands-on experiments with adaptive learning, healthcare diagnostics, and life optimization</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">🧠</div>
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Educational</div>
+            <div class="stat-description">Evidence-based learning experiences designed by AI education experts</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">✨</div>
+            <div class="stat-number">∞</div>
+            <div class="stat-label">Possibilities</div>
+            <div class="stat-description">Discover the unlimited potential of human-AI collaboration</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Preview -->
+    <section class="features-preview">
+      <div class="container">
+        <h2>Explore AI's Impact</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🎓</div>
+            <h3>Education</h3>
+            <p>Revolutionary adaptive learning systems that personalize education for every student, ensuring no one is left behind. AI tutors provide 24/7 support, adapting to individual learning styles and pace.</p>
+            <div class="feature-highlights">
+              <span class="highlight">Personalized Learning</span>
+              <span class="highlight">Equity Support</span>
+              <span class="highlight">Real-time Feedback</span>
+            </div>
+            <a href="education.html" class="feature-link">Explore Education →</a>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🩺</div>
+            <h3>Healthcare</h3>
+            <p>Advanced AI diagnostics and preventive care systems that democratize healthcare access. Early screening and risk assessment help prevent diseases before they develop.</p>
+            <div class="feature-highlights">
+              <span class="highlight">Early Detection</span>
+              <span class="highlight">Remote Care</span>
+              <span class="highlight">Preventive Medicine</span>
+            </div>
+            <a href="healthcare.html" class="feature-link">Explore Healthcare →</a>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🏡</div>
+            <h3>Life Management</h3>
+            <p>Intelligent life optimization systems that balance work, health, and sustainability. AI helps create personalized schedules that maximize productivity while maintaining well-being.</p>
+            <div class="feature-highlights">
+              <span class="highlight">Smart Scheduling</span>
+              <span class="highlight">Energy Optimization</span>
+              <span class="highlight">Carbon Tracking</span>
+            </div>
+            <a href="lifemanagement.html" class="feature-link">Explore Life Management →</a>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">✨</div>
+            <h3>Creativity</h3>
+            <p>Human-AI creative partnerships that amplify artistic potential and make creation accessible to everyone. AI becomes your creative collaborator and inspiration partner.</p>
+            <div class="feature-highlights">
+              <span class="highlight">AI Collaboration</span>
+              <span class="highlight">Rapid Prototyping</span>
+              <span class="highlight">Accessible Creation</span>
+            </div>
+            <a href="creativity.html" class="feature-link">Explore Creativity →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Experience the Future?</h2>
+          <p>Join thousands of learners, educators, and innovators exploring AI's potential through interactive scenarios and hands-on experiments. Discover how AI can enhance your life, work, and creativity.</p>
+          <div class="cta-buttons">
+            <a href="scenarios.html" class="cta primary">Explore Scenarios</a>
+            <a href="lab.html" class="cta secondary">Try Interactive Lab</a>
+            <a href="quiz.html" class="cta secondary">Take Knowledge Quiz</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
